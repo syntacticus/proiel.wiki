@@ -1,1 +1,1 @@
-For now see the [http://www.rubydoc.info/gems/proiel/](reference documentation).
+For now see the [reference documentation](http://www.rubydoc.info/gems/proiel/).
